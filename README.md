@@ -11,6 +11,6 @@ This version focuses entirely on the core mechanics of Blackjack. It is designed
 
 ## How to Play
 Run the script in your terminal:
-`python blackjack_final(no_betting).py`
+`python blackjack_no_betting.py`
 
 Follow the on-screen prompts to type `hit` or `stay` during your turn.
